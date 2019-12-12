@@ -19,7 +19,7 @@ This class have 3 constructor: one who get string , another who get cofficent an
 11.equals(Object obj) : the method get an object  and check if is a type of monom. If is not a type of monom She return false else she check if the coefficent and the power is equal. if the are equals she return true if the are not equal she return false.
 The monom class have also getters and setters for the cofficent and power.
 
-*Polynom:*
+***Polynom:***
 This object realizing  by ARRAYLIST of monoms.
 1._ Polynom():_this constractor doesn’t get eneything and build an empty polynom.
 2._ Polynom(String s) :_this constractor ger a String and build poynom from this string by Recpolynom function.
@@ -46,7 +46,7 @@ she copy the polynom able and pass on him with iterator and passing over the thi
 17._sort():_We sorted by the compare function in the Comparator class to sort by power from the big power to the smallest power. 
 18._init from string(String s):_gets a string and  check if it polynom and if yes returns a Polynom.
 
-*Complex Function:*
+***Complex Function:***
 This class represents a ComplexFunction.
 The frame of the Complex function: the operation is the head/father and the function is the children (right and left) if there is no operation (in this case : the string is a Monon or polynom) the operation will be None if there is no operation and just one function (in this case : the string is a Monon or polynom) the operation will be None and the f will be in the left
 This class have 5 constructors: an empty constructor , one who get a Polynom , one who get a function , another who get operation and 2 functions and the last constructor get 2 functions and string who represent the operation.
@@ -70,7 +70,7 @@ She also have the followig functions:
 17._copy():_the method copy this complex function to a new complex function and return it.
 18._equals(Object obj):_this func take the object and check what kind of object it is, she get just the type of object : Polynom, Monom, ComplexFunction . first of all she check if this looke like the object she get (by to string) and if not she check if F(x) is equal between (-100,100) .If  it looks the same or its equals for the all range the func return true else it return false.
 
-**Function_GUI:**
+****Function_GUI:****
 This class draw our functions, to read functions from file ,read from file and build a collection of function, and to save our collection of fuctions into a file.
 The function:
 1)initFromFile()– Init a new collection of functions from the file she reading ,each function use toString() function.
