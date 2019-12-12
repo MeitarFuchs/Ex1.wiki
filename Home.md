@@ -1,5 +1,6 @@
 Welcome to the Ex1 wiki!
 This project is about function and can draw them, the type of the function are: Monom , Polynom , Complex Function.
+
 **MONOM:**
 The monom forms are:(-/+)ax^b , (-/+)ax or (-/+)a 
  His fields are the coefficent and the power of the polynom.
@@ -17,6 +18,7 @@ This class have 3 constructor: one who get string , another who get cofficent an
 10. copy(): the method copy this monon to a new monom and return it.
 11.equals(Object obj) : the method get an object  and check if is a type of monom. If is not a type of monom She return false else she check if the coefficent and the power is equal. if the are equals she return true if the are not equal she return false.
 The monom class have also getters and setters for the cofficent and power.
+
 *Polynom:*
 This object realizing  by ARRAYLIST of monoms.
 1._ Polynom():_this constractor doesn’t get eneything and build an empty polynom.
@@ -43,7 +45,8 @@ she copy the polynom able and pass on him with iterator and passing over the thi
 16._ toString():_returns a string that represent our Polynom: In this function we had to handle some problems such as: if the prefix is non-minus then before adding the monom to the string representing the answer, we will add a plus before,if the prefix is minus we will add the monom as is. also if the power is 0/ 1 the string include the power.if the coefficient of the monom is 0, the function will add it to the answer stirng as ‘0’.
 17._sort():_We sorted by the compare function in the Comparator class to sort by power from the big power to the smallest power. 
 18._init from string(String s):_gets a string and  check if it polynom and if yes returns a Polynom.
-* Complex Function:*
+
+*Complex Function:*
 This class represents a ComplexFunction.
 The frame of the Complex function: the operation is the head/father and the function is the children (right and left) if there is no operation (in this case : the string is a Monon or polynom) the operation will be None if there is no operation and just one function (in this case : the string is a Monon or polynom) the operation will be None and the f will be in the left
 This class have 5 constructors: an empty constructor , one who get a Polynom , one who get a function , another who get operation and 2 functions and the last constructor get 2 functions and string who represent the operation.
@@ -66,6 +69,7 @@ She also have the followig functions:
 16.toString(): convert the complex function to a string and return it.
 17._copy():_the method copy this complex function to a new complex function and return it.
 18._equals(Object obj):_this func take the object and check what kind of object it is, she get just the type of object : Polynom, Monom, ComplexFunction . first of all she check if this looke like the object she get (by to string) and if not she check if F(x) is equal between (-100,100) .If  it looks the same or its equals for the all range the func return true else it return false.
+
 **Function_GUI:**
 This class draw our functions, to read functions from file ,read from file and build a collection of function, and to save our collection of fuctions into a file.
 The function:
