@@ -23,8 +23,9 @@ This object realizing  by ARRAYLIST of monoms.
 2._ Polynom(String s) :_this constractor ger a String and build poynom from this string by Recpolynom function.
 3._ RecPolynom(String s):_this function get a string and need to 
 check if the string is from the fram of a polynom and build it if is it.
-Polynom from a String such as:{"x", "3+1.4X^3-34x", "(2x^2-4)(-1.2x-7.1)", "(3-3.4x+1)((3.1x-1.2)-(3X^2-3.1))"}; This function use the function IsMonom (of monom object) to check evey monom she have.
- 4_.f(double x):_this function get a double number , calculating and return the value of the polynom with the number.         5. _add(Polynom_able p1):_this function is adding polynom_able to this polynom
+Polynom from a String such as:{"9", "2x^5-6", "(5)(-1x+x^7)", "(3-x^4-5)((8-x+2x^6-3x^5)-(9.7x-3.1))"}
+This function use the function IsMonom (of monom object) to check evey monom she have.
+4._f(double x):_this function get a double number , calculating and return the value of the polynom with the number.         5. _add(Polynom_able p1):_this function is adding polynom_able to this polynom
 she adding every monoms that have equals power and if there is no equals power to the power of the monom in the polynom able she adding it to the polynom as new monom(by adding function of monom). 
 6._add(Monom m1):_this function is adding Monom to this polynom she adding to monom the alredy exist ,if she found the power are equals and if not  she adding (adding the coefficients) it to the polynom as new monom to the end of the polynom(arrayList)(by adding function of monom).
  7._substract(Polynom_able p1):_this function is substracting polynom_able with this polynom.
